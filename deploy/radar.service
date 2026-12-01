@@ -1,0 +1,20 @@
+[Unit]
+Description=Radar Fusion Display Service
+After=graphical.target network.target
+Requires=graphical.target
+
+[Service]
+Type=simple
+User=xhl
+Group=xhl
+Environment=DISPLAY=:0
+Environment=XAUTHORITY=/home/xhl/.Xauthority
+ExecStart=/home/xhl/start_radar.sh
+WorkingDirectory=/home/xhl
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=graphical.target

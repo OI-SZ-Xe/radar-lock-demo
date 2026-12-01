@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.so
+venv/
+.venv/
+env/
+*.log
+*.tar.gz
+radar_pull.tmp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+screenshots/*.mp4
+
+pulled/
